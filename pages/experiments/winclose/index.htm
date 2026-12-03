@@ -1,11 +1,14 @@
 <!DOCTYPE html>
 <html>
+
     <head>
         <meta charset="UTF-8" />
         <title>Window.close() test</title>
-        <script type="text/javascript">window.setTimeout(() => window.close(), 5000)</script>
+        <script type="text/javascript">window.setTimeout(() => {window.open('','_self').close();}, 5000)</script>
     </head>
+
     <body>
         <p>The window will self-close in 5 seconds...</p>
     </body>
+
 </html>
